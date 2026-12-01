@@ -21,7 +21,7 @@ The Smart Delivery Management System allows users to enter shipment information,
 ```text
 Smart-Delivery-Management-System/
 │
-├── main.py
+├── Smart_Delivery.py
 └── README.md
 ```
 
@@ -38,12 +38,16 @@ Smart-Delivery-Management-System/
 git clone YOUR_REPOSITORY_URL
 ```
 
-2. Open the project folder.
+2. Open the project folder:
+
+```bash
+cd Smart-Delivery-Management-System
+```
 
 3. Run the application:
 
 ```bash
-python main.py
+python Smart_Delivery.py
 ```
 
 ## Cost Calculation
@@ -54,10 +58,33 @@ The estimated shipment cost is calculated using:
 Estimated Cost = Delivery Fee + (Weight × 5)
 ```
 
+## Example Output
+
+Searching for an existing shipment:
+
+```text
+Enter Tracking Code to search: SH-101
+Shipment found: SH-101 - Laptop
+```
+
+Searching for a shipment that does not exist:
+
+```text
+Shipment not found
+```
+
+Address copy behavior:
+
+```text
+===== Address Copy Behavior =====
+Original Address: Cairo, Nasr Street, 15
+Copied Address: Alexandria, Nasr Street, 15
+```
+
 ## Author
 
 **Tasneem Ahmed Ismail**
 
 ## Project Type
 
-Python Programming Assignment – Assignment 01
+Object-Oriented Programming Assignment – Assignment 01
