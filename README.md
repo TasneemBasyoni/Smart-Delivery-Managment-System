@@ -1,9 +1,5 @@
 # Smart Delivery Management System
-**Assignment 02 - Object Oriented Programming**
-- Student: Tasneem Ahmed Ismail Ali Basyoni
-- Code: 25020078
-- Faculty of Engineering, Communication Engineering, Benha National University
-- Supervisor: Dr. Shimaa Yosry
+- Author: Tasneem Ahmed Ismail Ali Basyoni
 ## About the Project
 A console application written in Python that manages shipments in a delivery center. It is a refactored version of Assignment 01 and now supports three shipment types using inheritance.
 ## Requirements
